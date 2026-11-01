@@ -13,7 +13,21 @@
     {
       "role": "Senior Consultant Developer",
       "company": "Thoughtworks",
-      "date": "Sep 2024 -- Present",
+      "date": "Sep 2026 -- Present",
+      "client": "Mercedes-Benz",
+      "desc": [
+        "Delivered an end-to-end feature enabling B2B leasing customers to select the payer responsible for transport costs, ensuring a zero-downtime production release, by developing the Kotlin/Spring Boot backend and React/Redux frontend, integrating in memory cache, and rolling out behind feature flags.",
+        "Improved Kafka pipeline reliability and eliminated blocked partitions and retry floods by implementing poison pill handling across 11 event listeners, and enforced the standard on all future listeners through automated architecture tests.",
+        "Resolved a production concurrency issue caused by simultaneous API calls, ensuring clients always receive a valid response instead of an error, by implementing safe retry logic.",
+        "Improved reliability of Kafka event publishing and reduced manual recovery effort by implementing the Transactional Outbox pattern (namastack-outbox), persisting business data and events in a single database transaction and using a retry process to publish them, ensuring no messages are lost during message broker outages.",
+        "Improved engineering efficiency and accelerated delivery timelines by adopting AI-assisted software development (AIFSD) with GitHub Copilot and Claude Code for code generation, refactoring, unit testing, and documentation."
+      ],
+      "tags": ["Kotlin", "Spring Boot", "ReactJS", "Kafka", "PostgreSQL", "Redux", "Feature Flags", "AI-Assisted Development"]
+    },
+    {
+      "role": "Senior Consultant Developer",
+      "company": "Thoughtworks",
+      "date": "Sep 2024 -- Aug 2026",
       "client": "OEConnection (OEC)",
       "desc": [
         "Led the end-to-end cloud migration of a mission-critical Order Management API, re-architecting it from legacy .NET Framework to a cloud-native .NET Core microservices architecture to enable scalable, highly-available deployment on AWS.",
