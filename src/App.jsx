@@ -2,10 +2,9 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import resumeData from './data/resume.json';
 import {
-  Github,
   Linkedin,
+  Download,
   Mail,
-  ExternalLink,
   Menu,
   Terminal,
   Database,
@@ -152,8 +151,8 @@ const App = () => {
               <a href="#contact" onClick={addRipple} className="btn btn-primary">
                 <Mail size={18} /> Get In Touch
               </a>
-              <a href={resumeData.profile.linkedin} onClick={addRipple} target="_blank" rel="noreferrer" className="btn btn-secondary">
-                <Linkedin size={18} /> LinkedIn
+              <a href={`${import.meta.env.BASE_URL}Nithesh_Velmurugan_Resume.pdf`} download="Nithesh_Velmurugan_Resume.pdf" onClick={addRipple} className="btn btn-secondary">
+                <Download size={18} /> Download CV
               </a>
             </motion.div>
           </motion.div>
